@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "297839352786",
+    "project_id": "smartlecturesystem-5b4d4",
+    "storage_bucket": "smartlecturesystem-5b4d4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:297839352786:android:0204f1506d2ec57371860b",
+        "android_client_info": {
+          "package_name": "com.example.smartlecture"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1_cBY_vRHHHBCFhqQmFCbHz05KXZRdRA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
